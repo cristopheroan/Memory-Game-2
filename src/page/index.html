@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória</title>
+    <link rel="stylesheet" href="/src/assets/css/main.css">
+    <link rel="stylesheet" href="/src/assets/css/reset.css">
+</head>
+<body>
+    <!-- TELA INICIAL -->
+     <div class="start-screen" id="startScreen">
+        <div class="start-box">
+            <h1>🎮 Jogo da Memória</h1>
+            <input type="text" id="playerName" placeholder="Digite seu nome..." maxlength="15"/>
+            
+            <!-- Dropdown de dificuldade -->
+            <select id="levelSelect">
+                <option value="facil">Fácil</option>
+                <option value="medio" selected>Médio</option>
+                <option value="dificil">Difícil</option>
+            </select>
+
+            <button id="startBtn">Iniciar</button>
+        </div>
+
+     </div>
+
+
+    <div class="container hidden" id="gameContainer">
+        <h2>JOGO DA MEMÓRIA</h2>
+
+        <div class="stats">
+            <div class="stat"><strong>Jogador:</strong> <span id="playerDisplay"></span></div>
+            <div class="stat"><strong>Movimentos:</strong> <span id="moves">0</span></div>
+            <div class="stat"><strong>Tempo:</strong> <span id="timer">00:00</span></div>
+        </div>
+
+        <div class="game"></div>
+        <button class="reset" onclick="resetGame()">JOGAR NOVAMENTE</button>
+    </div>
+
+    <!-- MENU DE RESULTADOS -->
+    <div class="menu-button" onclick="toggleMenu()">☰ Resultados</div>
+
+        <div class="results-menu" id="resultsMenu">
+            <h3>🏆 Resultados</h3>
+            <ul id="resultsList"></ul>
+        <button onclick="clearResults()">Limpar histórico</button>
+    </div>
+
+
+    <script src="/src/assets/js/ingine.js" defer></script>
+</body>
+</html>
